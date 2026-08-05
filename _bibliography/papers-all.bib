@@ -1,9 +1,30 @@
 ---
 ---
 
+@article{frey2026advances,
+  title={Advances, challenges, and opportunities for legged robots},
+  author={Frey, Jonas and Mattamala, Mat{\'\i}as and Park, Hae-Won and Mittal, Mayank and Martius, Georg and Osborne, Maike and Sparrow, Robert and Hutter, Marco},
+  journal={Science Robotics},
+  volume={11},
+  number={116},
+  pages={eaee0787},
+  year={2026},
+  abstract={Humanoid and quadrupedal robots have the potential to revolutionize the way we work, interact, and coexist with intelligent machines. To understand their effects on society and how they can enable scientific discovery, we assess the current capabilities of these systems along hardware, locomotion, autonomy, data, and applications. We identify recent advances and key open challenges that must be overcome to enable widespread adoption and new use cases for legged robots. Last, we provide an outlook on the future of legged robots, exploring their ethical considerations, economic potential, policy implications, and broader societal effects.},
+  html={https://www.science.org/doi/epdf/10.1126/scirobotics.aee0787},
+}
+
+@inproceedings{joarder2026tactspace,
+  title={TactSpace: Learning a Physics-enriched Shared Latent Space for Tactile Sim-to-Real Transfer},
+  author={Joarder, Arunim and Bhardwaj, Arjun and Zurbr{\"u}gg, Ren{\'e} and Mittal, Mayank and P{\"u}ntener, Florin and Bielefeldt, Sira and Roman, Cosmin and Patil, Vaishakh and Hutter, Marco},
+  booktitle={IROS},
+  arxiv={2606.18959},
+  year={2026},
+  abstract={Tactile sensing provides direct measurements of contact interactions that are essential for robotic manipulation. However, current simulators lack the fidelity to faithfully model the complex deformation and transduction mechanics of tactile sensors, severely hindering sim-to-real transfer in robot learning pipelines. To address this challenge, we propose a multi-modal representation learning framework that aligns heterogeneous tactile modalities within a shared latent space, eliminating the need for accurate raw-signal simulation while preserving relevant contact information. Our approach employs modality-specific encoders to project diverse tactile observations, such as simulated penetration depth and real-world capacitance, into a common embedding space. The model is trained using self- and cross-reconstruction objectives alongside contrastive alignment, encouraging modality-invariant yet information-rich representations. We evaluate the learned embeddings on indenter shape identification, force prediction, and geometric reconstruction tasks, training exclusively in simulation and testing directly on real sensor measurements. Our results demonstrate zero-shot sim-to-real transfer across physically dissimilar representations. Furthermore, incorporating multi-physics simulation modalities yields more informative embeddings that transfer across diverse downstream tasks, demonstrating a 16.7\% reduction in force prediction error and a 45.8\% reduction in shape reconstruction error. Finally, we release an efficient Warp-based implementation of a penalty-based tactile simulation model for Isaac Lab, enabling scalable tactile data generation.},
+}
+
 @inproceedings{bhardwaj2026viserdex,
   title={ViserDex: Visual Sim-to-Real for Robust Dexterous In-hand Reorientation},
-  author={Bhardwaj, Arjun and Mittal, Mayank and Patil, Vaishakh and Hutter, Marco},
+  author={Bhardwaj, Arjun and Wilder-Smith, Maximum and Mittal, Mayank and Patil, Vaishakh and Hutter, Marco},
   booktitle={RSS},
   abstract={In-hand object reorientation requires precise estimation of the object pose to handle complex task dynamics. While RGB sensing offers rich semantic cues for pose tracking, existing solutions rely on multi-camera setups or costly ray tracing. We present a sim-to-real framework for monocular RGB in-hand reorientation that integrates 3D Gaussian Splatting (3DGS) to bridge the visual sim-to-real gap. Our key insight is performing domain randomization in the Gaussian representation space: by applying physically consistent, pre-rendering augmentations to 3D Gaussians, we generate photorealistic, randomized visual data for object pose estimation. The manipulation policy is trained using curriculum-based reinforcement learning with teacher-student distillation, enabling efficient learning of complex behaviors. Importantly, both perception and control models can be trained independently on consumer-grade hardware, eliminating the need for large compute clusters. Experiments show that the pose estimator trained with 3DGS data outperforms those trained using conventional rendering data in challenging visual environments. We validate the system on a physical multi-fingered hand equipped with an RGB camera, demonstrating robust reorientation of five diverse objects even under challenging lighting conditions. Our results highlight Gaussian splatting as a practical path for RGB-only dexterous manipulation.},
   year={2026},
