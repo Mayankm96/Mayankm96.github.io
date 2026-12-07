@@ -1,6 +1,51 @@
 ---
 ---
 
+@inproceedings{bhardwaj2026goaldex,
+  title={GoalDex: Learning Image-Goal-Conditioned Policies for Dexterous In-Hand Manipulation},
+  author={Bhardwaj, Arjun and Mittal, Mayank and Wilder-Smith, Maximum and Patil, Vaishakh and Hutter, Marco},
+  booktitle={CoRL},
+  year={2026},
+  arxiv={2611.02171},
+  html={https://rffr.leggedrobotics.com/works/goaldex/},
+  abstract={GoalDex learns to reorient objects within a dexterous hand from camera images and joint measurements. A policy trained from teachers with access to simulator state learns both visual features and control, with object reconstruction as an auxiliary task. A target image specifies the desired orientation directly. The same policy transferred from simulation to a real hand and reoriented five different objects.},
+  abbr={goaldex},
+}
+
+@article{amiet2026rubik,
+  title={Solving a Giant Rubik's Cube with a Quadruped Robot},
+  author={Amiet, Lukas and S{\'a}nchez-Blanco Repgen, Gabriel and Mittal, Mayank and Klemm, Victor and Cramariuc, Andrei and Hutter, Marco and Cadena, Cesar},
+  journal={arXiv},
+  year={2026},
+  arxiv={2610.24610},
+  html={https://leggedrobotics.github.io/rubik-skills/},
+  abstract={A quadruped autonomously solves an oversized Rubik's Cube by manipulating it with its feet. Onboard RGB-D observations recover the cube pose and color configuration from several viewpoints. A planner translates a cube solution into learned whole-body skills that flip the cube and turn individual layers. The robot completed three physical solves of roughly 30 moves each in eight to nine minutes.},
+  abbr={rubik-skills},
+}
+
+@article{engelbracht2026forcetwin,
+  title={ForceTwin: Physics-informed Digital Twins for Robotic Manipulation from Instrumented Human Interaction},
+  author={Engelbracht, Tim and Zurbr{\"u}gg, Ren{\'e} and Mittal, Mayank and Hutter, Marco and Pollefeys, Marc and Blum, Hermann and Bauer, Zuria},
+  journal={arXiv},
+  year={2026},
+  arxiv={2609.21751},
+  html={https://timengelbracht.github.io/forcetwin-website/},
+  abstract={ForceTwin builds digital twins of articulated objects from the motion and interaction forces recorded by a handheld sensing gripper. The model identifies joint motion, inertia, friction, and damping, and learns a residual for effects such as springs and door closers. Used to control Spot and a Franka FR3, the twins achieved 87 percent goal completion across nine robot-object pairs. The same twins also supported training door-traversal policies that transferred to hardware.},
+  abbr={forcetwin},
+}
+
+@article{tolomei2026contact,
+  title={Contact-Guided Exploration for Non-Prehensile Locomanipulation With Multi-Critic RL},
+  author={Tolomei, Simone and Mittal, Mayank and Angelini, Franco and Garabini, Manolo and Salaris, Paolo and Hutter, Marco},
+  journal={IEEE Robotics and Automation Letters},
+  year={2026},
+  doi={10.1109/LRA.2026.3733608},
+  arxiv={2608.28140},
+  html={https://tolomeis.github.io/contact-guided-exp/},
+  abstract={This work uses a separate reinforcement learning critic to guide a mobile manipulator toward promising contact points early in training. The contact reward gradually loses influence as the policy shifts toward completing the task. Candidate points come from a general-purpose grasp predictor. The approach was evaluated on box pushing, chair transport, and dishwasher opening, with chair transport demonstrated on a real quadrupedal manipulator.},
+  abbr={contact-guided-exploration},
+}
+
 @inproceedings{bhardwaj2026viserdex,
   title={ViserDex: Visual Sim-to-Real for Robust Dexterous In-hand Reorientation},
   author={Bhardwaj, Arjun and Wilder-Smith, Maximum and Mittal, Mayank and Patil, Vaishakh and Hutter, Marco},
@@ -10,6 +55,18 @@
   arxiv={2604.11138},
   html={https://rffr.leggedrobotics.com/works/viserdex/},
   abbr={viserdex},
+}
+
+@article{patel2026defm,
+  title={DeFM: Learning Foundation Representations from Depth for Robotics},
+  author={Patel, Manthan and Frey, Jonas and Mittal, Mayank and Yang, Fan and Hansson, Alexander and Bar, Amir and Cadena, Cesar and Hutter, Marco},
+  journal={IEEE Transactions on Robotics},
+  year={2026},
+  doi={10.1109/TRO.2026.3749449},
+  arxiv={2601.18923},
+  html={https://de-fm.github.io/},
+  abstract={DeFM is a self-supervised foundation model for robot perception trained on about 60 million depth images. Its input normalization preserves metric information across scales, and smaller distilled models support deployment on resource-constrained robots. A frozen depth encoder works across classification, segmentation, navigation, locomotion, and manipulation, with experiments covering transfer from simulation to real environments.},
+  abbr={defm},
 }
 
 @article{mittal2025isaac,

@@ -54,3 +54,28 @@ isaaclab:
 
 viserdex:
   img: teasers/viserdex.gif
+
+goaldex:
+  # Real-robot demo and poster from https://rffr.leggedrobotics.com/works/goaldex/
+  img: teasers/goaldex.gif
+  alt: A dexterous hand turns a marked cube toward the orientation shown in a goal image.
+
+rubik-skills:
+  # Full-solve poster and cube-flip demo from https://leggedrobotics.github.io/rubik-skills/
+  img: teasers/rubik-skills.gif
+  alt: A quadruped uses its feet to manipulate a giant Rubik's Cube.
+
+forcetwin:
+  # Overview figure and demo from https://timengelbracht.de/forcetwin/
+  img: teasers/forcetwin.gif
+  alt: ForceTwin models the forces needed to move articulated kitchen fixtures.
+
+contact-guided-exploration:
+  # Hardware demo from https://tolomeis.github.io/contact-guided-exp/
+  img: teasers/contact-guided-exploration.gif
+  alt: A quadrupedal mobile manipulator moves a chair toward a floor marker.
+
+defm:
+  # Overview figure and manipulation demo from https://de-fm.github.io/
+  img: teasers/defm.gif
+  alt: DeFM uses depth features for robotic tasks such as in-hand object reorientation.

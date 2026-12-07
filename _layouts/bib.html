@@ -2,13 +2,14 @@
 ---
 
 
+{% assign teaser = site.data.teasers[entry.abbr] %}
 <div id="{{entry.key}}"  class="col three {% if entry.selected %}yellow-box{% endif %}">
-  <div style="clear: both;">
-    <div style="">
-        <img class="col bibone first" src="{{ site.data.teasers[entry.abbr].img| prepend: '/assets/img/' | prepend: site.baseurl | prepend: site.url }}">
+  {% if teaser.img %}
+    <div style="clear: both;">
+      <img class="col bibone first" src="{{ teaser.img | prepend: '/assets/img/' | prepend: site.baseurl | prepend: site.url }}" alt="{{ teaser.alt | escape }}"{% if teaser.credit %} title="{{ teaser.credit | escape }}"{% endif %}>
     </div>
-  </div>
-  <div class="col bibtwo last">
+  {% endif %}
+  <div class="col {% if teaser.img %}bibtwo{% else %}three{% endif %} last">
     {% if entry.type == "thesis" %}
       {{reference}}
     {% else %}
@@ -76,8 +77,6 @@
     {% endif %}
     {% if entry.arxiv %}
       [<a href="http://arxiv.org/abs/{{ entry.arxiv }}" target="_blank">arXiv</a>]
-    {% else%}
-      [arXiv (available soon)]
     {% endif %}
     {% if entry.video %}
       [<a href="{{ entry.video }}" target="_blank">Video</a>]

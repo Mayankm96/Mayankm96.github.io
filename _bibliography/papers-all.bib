@@ -1,6 +1,51 @@
 ---
 ---
 
+@inproceedings{bhardwaj2026goaldex,
+  title={GoalDex: Learning Image-Goal-Conditioned Policies for Dexterous In-Hand Manipulation},
+  author={Bhardwaj, Arjun and Mittal, Mayank and Wilder-Smith, Maximum and Patil, Vaishakh and Hutter, Marco},
+  booktitle={CoRL},
+  year={2026},
+  arxiv={2611.02171},
+  html={https://rffr.leggedrobotics.com/works/goaldex/},
+  abstract={GoalDex learns to reorient objects within a dexterous hand from camera images and joint measurements. A policy trained from teachers with access to simulator state learns both visual features and control, with object reconstruction as an auxiliary task. A target image specifies the desired orientation directly. The same policy transferred from simulation to a real hand and reoriented five different objects.},
+  abbr={goaldex},
+}
+
+@article{amiet2026rubik,
+  title={Solving a Giant Rubik's Cube with a Quadruped Robot},
+  author={Amiet, Lukas and S{\'a}nchez-Blanco Repgen, Gabriel and Mittal, Mayank and Klemm, Victor and Cramariuc, Andrei and Hutter, Marco and Cadena, Cesar},
+  journal={arXiv},
+  year={2026},
+  arxiv={2610.24610},
+  html={https://leggedrobotics.github.io/rubik-skills/},
+  abstract={A quadruped autonomously solves an oversized Rubik's Cube by manipulating it with its feet. Onboard RGB-D observations recover the cube pose and color configuration from several viewpoints. A planner translates a cube solution into learned whole-body skills that flip the cube and turn individual layers. The robot completed three physical solves of roughly 30 moves each in eight to nine minutes.},
+  abbr={rubik-skills},
+}
+
+@article{engelbracht2026forcetwin,
+  title={ForceTwin: Physics-informed Digital Twins for Robotic Manipulation from Instrumented Human Interaction},
+  author={Engelbracht, Tim and Zurbr{\"u}gg, Ren{\'e} and Mittal, Mayank and Hutter, Marco and Pollefeys, Marc and Blum, Hermann and Bauer, Zuria},
+  journal={arXiv},
+  year={2026},
+  arxiv={2609.21751},
+  html={https://timengelbracht.github.io/forcetwin-website/},
+  abstract={ForceTwin builds digital twins of articulated objects from the motion and interaction forces recorded by a handheld sensing gripper. The model identifies joint motion, inertia, friction, and damping, and learns a residual for effects such as springs and door closers. Used to control Spot and a Franka FR3, the twins achieved 87 percent goal completion across nine robot-object pairs. The same twins also supported training door-traversal policies that transferred to hardware.},
+  abbr={forcetwin},
+}
+
+@article{tolomei2026contact,
+  title={Contact-Guided Exploration for Non-Prehensile Locomanipulation With Multi-Critic RL},
+  author={Tolomei, Simone and Mittal, Mayank and Angelini, Franco and Garabini, Manolo and Salaris, Paolo and Hutter, Marco},
+  journal={IEEE Robotics and Automation Letters},
+  year={2026},
+  doi={10.1109/LRA.2026.3733608},
+  arxiv={2608.28140},
+  html={https://tolomeis.github.io/contact-guided-exp/},
+  abstract={This work uses a separate reinforcement learning critic to guide a mobile manipulator toward promising contact points early in training. The contact reward gradually loses influence as the policy shifts toward completing the task. Candidate points come from a general-purpose grasp predictor. The approach was evaluated on box pushing, chair transport, and dishwasher opening, with chair transport demonstrated on a real quadrupedal manipulator.},
+  abbr={contact-guided-exploration},
+}
+
 @article{frey2026advances,
   title={Advances, challenges, and opportunities for legged robots},
   author={Frey, Jonas and Mattamala, Mat{\'\i}as and Park, Hae-Won and Mittal, Mayank and Martius, Georg and Osborne, Maike and Sparrow, Robert and Hutter, Marco},
@@ -9,6 +54,8 @@
   number={116},
   pages={eaee0787},
   year={2026},
+  doi={10.1126/scirobotics.aee0787},
+  arxiv={2607.28952},
   abstract={Humanoid and quadrupedal robots have the potential to revolutionize the way we work, interact, and coexist with intelligent machines. To understand their effects on society and how they can enable scientific discovery, we assess the current capabilities of these systems along hardware, locomotion, autonomy, data, and applications. We identify recent advances and key open challenges that must be overcome to enable widespread adoption and new use cases for legged robots. Last, we provide an outlook on the future of legged robots, exploring their ethical considerations, economic potential, policy implications, and broader societal effects.},
   html={https://www.science.org/doi/epdf/10.1126/scirobotics.aee0787},
 }
@@ -18,6 +65,7 @@
   author={Joarder, Arunim and Bhardwaj, Arjun and Zurbr{\"u}gg, Ren{\'e} and Mittal, Mayank and P{\"u}ntener, Florin and Bielefeldt, Sira and Roman, Cosmin and Patil, Vaishakh and Hutter, Marco},
   booktitle={IROS},
   arxiv={2606.18959},
+  html={https://leggedrobotics.github.io/tactspace-web/},
   year={2026},
   abstract={Tactile sensing provides direct measurements of contact interactions that are essential for robotic manipulation. However, current simulators lack the fidelity to faithfully model the complex deformation and transduction mechanics of tactile sensors, severely hindering sim-to-real transfer in robot learning pipelines. To address this challenge, we propose a multi-modal representation learning framework that aligns heterogeneous tactile modalities within a shared latent space, eliminating the need for accurate raw-signal simulation while preserving relevant contact information. Our approach employs modality-specific encoders to project diverse tactile observations, such as simulated penetration depth and real-world capacitance, into a common embedding space. The model is trained using self- and cross-reconstruction objectives alongside contrastive alignment, encouraging modality-invariant yet information-rich representations. We evaluate the learned embeddings on indenter shape identification, force prediction, and geometric reconstruction tasks, training exclusively in simulation and testing directly on real sensor measurements. Our results demonstrate zero-shot sim-to-real transfer across physically dissimilar representations. Furthermore, incorporating multi-physics simulation modalities yields more informative embeddings that transfer across diverse downstream tasks, demonstrating a 16.7\% reduction in force prediction error and a 45.8\% reduction in shape reconstruction error. Finally, we release an efficient Warp-based implementation of a penalty-based tactile simulation model for Isaac Lab, enabling scalable tactile data generation.},
 }
@@ -31,6 +79,18 @@
   arxiv={2604.11138},
   html={https://rffr.leggedrobotics.com/works/viserdex/},
   abbr={viserdex},
+}
+
+@article{patel2026defm,
+  title={DeFM: Learning Foundation Representations from Depth for Robotics},
+  author={Patel, Manthan and Frey, Jonas and Mittal, Mayank and Yang, Fan and Hansson, Alexander and Bar, Amir and Cadena, Cesar and Hutter, Marco},
+  journal={IEEE Transactions on Robotics},
+  year={2026},
+  doi={10.1109/TRO.2026.3749449},
+  arxiv={2601.18923},
+  html={https://de-fm.github.io/},
+  abstract={DeFM is a self-supervised foundation model for robot perception trained on about 60 million depth images. Its input normalization preserves metric information across scales, and smaller distilled models support deployment on resource-constrained robots. A frozen depth encoder works across classification, segmentation, navigation, locomotion, and manipulation, with experiments covering transfer from simulation to real environments.},
+  abbr={defm},
 }
 
 @article{mittal2025isaac,
@@ -58,6 +118,17 @@
 }
 
 
+@article{schwarke2025rsl,
+  title={RSL-RL: A Learning Library for Robotics Research},
+  author={Schwarke, Clemens and Mittal, Mayank and Rudin, Nikita and Hoeller, David and Hutter, Marco},
+  journal={arXiv},
+  year={2025},
+  arxiv={2509.10771},
+  code={https://github.com/leggedrobotics/rsl_rl},
+  abstract={RSL-RL is a compact, open-source reinforcement learning library designed for robotics experiments. Its modular implementation lets researchers adapt algorithms and networks alongside robotics-specific training extensions. Training runs entirely on the GPU for high throughput across many simulated environments. The paper reports results from simulation benchmarks and experiments with physical robots.},
+  abbr={rsl-rl},
+}
+
 @inproceedings{cathomen2025divide,
   title={Divide, Discover, Deploy: Factorized Skill Learning with Symmetry and Style Priors},
   author={Cathomen, Rafael and Mittal, Mayank and Vlastelica, Marin and Hutter, Marco},
@@ -68,6 +139,16 @@
   html={https://leggedrobotics.github.io/d3-skill-discovery/},
   abbr= {d3-skill-discovery},
   award={Oral (top 6%)},
+}
+
+@workshop{mittal2025learning,
+  title={Learning Whole-Body Loco-Manipulation Skills},
+  author={Mittal, Mayank},
+  booktitle={RSS Pioneers Workshop},
+  year={2025},
+  html={https://openreview.net/pdf/4814ca7b2efa3e421bcf6ecd21ab1327b2f7e7d0.pdf},
+  abstract={This RSS Pioneers research statement outlines how legged manipulators can learn to coordinate arms and legs while moving, balancing, and interacting with objects. It reviews work on GPU-accelerated simulation, whole-body control, and learned multi-contact skills that transfer to quadrupedal hardware. It proposes simulation benchmarks and online planners as steps toward generalizing multi-limb manipulation to new tasks and environments.},
+  abbr={rss-pioneers-locomanipulation},
 }
 
 @inproceedings{portela2024whole,
@@ -156,6 +237,19 @@
   code= {https://github.com/leggedrobotics/viplanner},
 }
 
+@inproceedings{yu2024orbitsurgical,
+  title={Orbit-Surgical: An Open-Simulation Framework for Learning Surgical Augmented Dexterity},
+  author={Yu, Qinxi and Moghani, Masoud and Dharmarajan, Karthik and Schorp, Vincent and Panitch, William Chung-Ho and Liu, Jingzhou and Hari, Kush and Huang, Huang and Mittal, Mayank and Goldberg, Ken and Garg, Animesh},
+  booktitle={ICRA},
+  year={2024},
+  pages={15509--15516},
+  doi={10.1109/ICRA57147.2024.10611637},
+  arxiv={2404.16027},
+  html={https://orbit-surgical.github.io/},
+  abstract={ORBIT-Surgical uses NVIDIA Omniverse to provide photorealistic, physics-based simulation for surgical robotics. It includes 14 training tasks for the da Vinci Research Kit and Smart Tissue Autonomous Robot. GPU-parallel environments support reinforcement learning, imitation learning, and synthetic data generation for perception. The authors demonstrate that policies trained in simulation can run on a physical da Vinci Research Kit.},
+  abbr={orbit-surgical},
+}
+
 @inproceedings{mittal2023orbit,
   title={ORBIT: A Unified Simulation Framework for Interactive Robot Learning Environments},
   author={Mittal, Mayank and Yu, Calvin and Yu, Qinxi and Liu, Jingzhou and Rudin, Nikita and Hoeller, David and others},
@@ -168,6 +262,19 @@
   html={https://isaac-orbit.github.io/},
   code={https://github.com/NVIDIA-Omniverse/orbit},
   selected={true},
+}
+
+@inproceedings{wang2023affordances,
+  title={Self-Supervised Learning of Action Affordances as Interaction Modes},
+  author={Wang, Liquan and Dvornik, Nikita and Dubeau, Rafael and Mittal, Mayank and Garg, Animesh},
+  booktitle={ICRA},
+  year={2023},
+  pages={7279--7286},
+  doi={10.1109/ICRA48891.2023.10161371},
+  arxiv={2305.17565},
+  html={https://actaim.github.io/},
+  abstract={ActAIM learns a generative model of useful ways to interact with articulated objects using simulated depth observations. It identifies successful interactions through changes in the observed scene and discovers modes without labeled interaction data. Experiments show that the model covers diverse manipulation strategies, generalizes to unseen objects, and can be adapted to reach a specified object state.},
+  abbr={actaim},
 }
 
 @inproceedings{2202.12385,
@@ -195,7 +302,7 @@ video = {https://www.youtube.com/watch?v=m3rJWJVzYuY},
   code={https://github.com/pairlab/leibnizgym}
 }
 
-@inproceedings{2002.10451,
+@inproceedings{mittal2022articulated,
 Author = {Mayank Mittal and David Hoeller and Farbod Farshidian and Marco Hutter and Animesh Garg},
 Title = {Articulated Object Interaction in Unknown Scenes with Whole-Body Mobile Manipulation},
 abstract = {A kitchen assistant needs to operate human-scale objects, such as cabinets and ovens, in unmapped environments with dynamic obstacles. Autonomous interactions in such real-world environments require integrating dexterous manipulation and fluid mobility. While mobile manipulators in different form-factors provide an extended workspace, their real-world adoption has been limited. This limitation is in part due to two main reasons: 1) inability to interact with unknown human-scale objects such as cabinets and ovens, and 2) inefficient coordination between the arm and the mobile base. Executing a high-level task for general objects requires a perceptual understanding of the object as well as adaptive whole-body control among dynamic obstacles. In this paper, we propose a two-stage architecture for autonomous interaction with large articulated objects in unknown environments. The first stage uses a learned model to estimate the articulated model of a target object from an RGB-D input and predicts an action-conditional sequence of states for interaction. The second stage comprises of a whole-body motion controller to manipulate the object along the generated kinematic plan. We show that our proposed pipeline can handle complicated static and dynamic kitchen settings. Moreover, we demonstrate that the proposed approach achieves better performance than commonly used control methods in mobile manipulation.},
