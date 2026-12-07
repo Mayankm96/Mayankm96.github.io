@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+
+  <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <title>Mayank Mittal | Learning Locomotion-Manipulation Control</title>
+  <meta name="description" content="A simple website for a Roboticist.
+">
+
+  <link rel="shortcut icon" href="/assets/img/favicon.ico">
+
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="canonical" href="/projects/0_deeprl_alma/">
+</head>
+
+
+  <body>
+
+    <header class="site-header">
+
+  <div class="wrapper">
+
+    
+    <span class="site-title">
+        
+        <strong>Mayank</strong> Mittal
+    </span>
+    
+
+    <nav class="site-nav">
+      <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <label for="nav-trigger">
+          <span class="menu-icon">
+            <svg viewBox="0 0 18 15" width="18px" height="15px">
+              <path fill="#424242" d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.031C17.335,0,18,0.665,18,1.484L18,1.484z"/>
+              <path fill="#424242" d="M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0c0-0.82,0.665-1.484,1.484-1.484 h15.031C17.335,6.031,18,6.696,18,7.516L18,7.516z"/>
+              <path fill="#424242" d="M18,13.516C18,14.335,17.335,15,16.516,15H1.484C0.665,15,0,14.335,0,13.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.031C17.335,12.031,18,12.696,18,13.516L18,13.516z"/>
+            </svg>
+          </span>
+        </label>
+
+      <div class="trigger">
+        <!-- About -->
+        <a class="page-link" href="/">about</a>
+
+        <!-- Miscellarnous -->
+        <a class="page-link" href="/#publications">publications</a>
+        <!-- <a class="page-link" href="/projects">projects</a> -->
+        <a class="page-link" href="/activities">activities</a>
+
+        <!-- Blog -->
+        <!-- <a class="page-link" href="/blog/">blog</a> -->
+
+        <!-- CV link -->
+        <a class="page-link" href="/assets/documents/Mayank_CV.pdf">vitae</a>
+
+      </div>
+    </nav>
+
+  </div>
+
+</header>
+
+
+
+    <div class="page-content">
+      <div class="wrapper">
+        <div class="post">
+
+  <header class="post-header">
+    <h1 class="post-title">Learning Locomotion-Manipulation Control</h1>
+    <h5 class="post-description">Semester Thesis</h5>
+  </header>
+
+  <article class="post-content Learning Locomotion-Manipulation Control clearfix">
+    <p><em>Duration:</em> March’19 - July’19</p>
+
+<p><em>Supervisors:</em> Vassilios Tsounis, David Hoeller, <a href="https://rsl.ethz.ch/the-lab/people/person-detail.html?persid=121911">Prof. Marco Hutter</a></p>
+
+<p>Although a lot of work has been towards the autonomy of mobile robots and manipulators, developments in the field of mobile manipulators have been slower mainly due to the complexity of these robots. In the last few years, deep reinforcement learning (RL) has emerged a promising solution for such kind of complex problems and have shown to work well even in high-dimensional continuous domains.</p>
+
+<p>This work considers the problem of learning policies for a mobile manipulator in partially observable domains. We consider the robot ALMA, a completely torque-controlled quadrupedal robot with six degrees of freedom robotic arm mounted on it. We formulated the learning problem as a cooperative multi-agent system comprising of the quadrupedal robot and the robotic arm, and extend the single-agent deep RL algorithm based on policy gradients to this setting. Specifically, we examined the centralized and decentralized multi-agent system designs without any explicit communication between the agents. We showed that learning based on a completely decentralized multi-agent system tends to outperform a centralized multi-agent system on a suite of cooperative control tasks that we propose in this work. These tasks were designed in order to train command conditioned policies for the robot. We considered the base velocity command for the mobile platform and the desired end-effector position of the manipulator as the set of commands for learning a holistic controller.</p>
+
+<p align="center">
+  <img style="vertical-align:middle" src="/assets/img/projects/rsl-alma/alma.gif" alt="" title="Random end-effector and base velocity commands" />
+</p>
+
+<!-- <div>
+    <img class="col three" height="50%" width="50%" src="/assets/img/projects/rsl-alma/summary_obs_actions.png" alt="" title="Overview of Agent's Observations and Actions"/>
+</div> -->
+
+  </article>
+
+  
+
+</div>
+
+      </div>
+    </div>
+
+    <footer>
+
+  <div class="wrapper">
+    <center>
+      &copy; Copyright 2026 Mayank Mittal.
+      Powered by <a href="http://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
+
+      
+    </center>
+  </div>
+
+</footer>
+
+
+    <!-- Load jQuery -->
+<script src="//code.jquery.com/jquery-1.12.4.min.js"></script>
+
+<!-- Load Common JS -->
+<script src="/assets/js/common.js"></script>
+
+
+<!-- Load KaTeX -->
+<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/KaTeX/0.7.1/katex.min.css">
+<script src="//cdnjs.cloudflare.com/ajax/libs/KaTeX/0.7.1/katex.min.js"></script>
+<script src="/assets/js/katex.js"></script>
+
+
+
+
+<!-- Include custom icon fonts -->
+<link rel="stylesheet" href="/assets/css/font-awesome.min.css">
+<link rel="stylesheet" href="/assets/css/academicons.min.css">
+
+<!-- Google Analytics -->
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-92958928-1', 'auto');
+  ga('send', 'pageview');
+</script>
+
+
+  </body>
+
+</html>
