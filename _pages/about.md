@@ -28,8 +28,7 @@ I also founded the [AUV-IITK](https://auv-iitk.github.io/#/landing-page) team. -
 
 At [NVIDIA](https://www.nvidia.com/), I am the primary developer of [NVIDIA Isaac Lab](https://developer.nvidia.com/isaac/lab), an open-source framework for robot learning in simulation. I built much of its core infrastructure for large-scale training and continue to shape its technical direction.
 
-For collaborations or research discussions, feel free to reach out on
-[email](mailto:mittalma@ethz.ch)!
+If something you have been working on connects with my research and gives you an idea for working together, I'd love to hear about it. Feel free to [send me a short note](mailto:mittalma@ethz.ch) with a link to your project.
 
 <!-- _Shameless promotion:_  
 For undergrad/graduate students at [ETH Zurich](https://ethz.ch/en.html): In case you are looking for semester projects or master thesis, please check [here](https://rsl.ethz.ch/education-students.html) for available projects with me and other amazing people in our group! -->
